@@ -20,5 +20,6 @@ Op deze afbeelding zie je het mobile design. Ik heb ervoor gekozen om alles in 1
 ![Desktop](https://github.com/M4TThys123/chippr-beyco-improve-find-flow/blob/main/assets/afb/sprint%205%20destop%20layout.JPG)
 Op deze afbeelding zie je het desktop design. Ik heb ervoor gekozen om deze een min width te geven van 40em. Ik heb de ontwerp beslissing gemaakt om er 3 grids van te maken.
 
-Na het maken van deze schetsen ben ik verder gegaan met het designen in de browser. Hieronder zie je het eindresultaat.
+### Design in browser
 ![Designen in de browser](https://github.com/M4TThys123/chippr-beyco-improve-find-flow/blob/main/assets/afb/design%20in%20browser.png)
+Na het maken van deze schetsen ben ik verder gegaan met het designen in de browser. Hieronder zie je het eindresultaat.
